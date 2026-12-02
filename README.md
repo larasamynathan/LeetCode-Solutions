@@ -38,6 +38,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0605-can-place-flowers](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0605-can-place-flowers) |
 | [0621-task-scheduler](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0621-task-scheduler) |
+| [0622-design-circular-queue](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0622-design-circular-queue) |
 | [0643-maximum-average-subarray-i](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0682-baseball-game](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0724-find-pivot-index) |
@@ -292,10 +293,12 @@
 | ------- |
 | [0155-min-stack](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0155-min-stack) |
 | [0303-range-sum-query-immutable](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0303-range-sum-query-immutable) |
+| [0622-design-circular-queue](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0622-design-circular-queue) |
 ## Queue
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
+| [0622-design-circular-queue](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0622-design-circular-queue) |
 ## Trie
 |  |
 | ------- |
@@ -314,6 +317,7 @@
 | [0148-sort-list](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0148-sort-list) |
 | [0206-reverse-linked-list](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0328-odd-even-linked-list) |
+| [0622-design-circular-queue](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0622-design-circular-queue) |
 | [0876-middle-of-the-linked-list](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
