@@ -1,22 +1,25 @@
 class Solution {
     public int longestOnes(int[] a, int k) {
+        
+        int left=0;
         int zerocount=0;
-        int start=0;
-        int max_ones=0;
-        for(int end=0;end<a.length;end++)
+        int n=a.length;
+        for(int right=0;right<n;right++)
         {
-            if(a[end]==0)
+            if(a[right]== 0)
             {
                 zerocount++;
             }
-            while(zerocount>k)
+            if(zerocount>k)
             {
-                if(a[start]==0)
+                if(a[left]==0)
+                {
                 zerocount--;
-                start++;
+                }
+                left++;
             }
-            max_ones=Math.max(max_ones,end-start+1);
+            
         }
-        return max_ones;
+        return n-left;
     }
 }
