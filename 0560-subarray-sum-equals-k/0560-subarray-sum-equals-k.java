@@ -1,19 +1,19 @@
 class Solution {
     public int subarraySum(int[] a, int k) {
+        HashMap<Integer,Integer> map=new HashMap<>();
+        map.put(0,1);
         int count=0;
-        for(int i=0;i<a.length;i++)
-        {   
-            int sum=0;
-            for(int j=i;j<a.length;j++)
+        int prefixsum=0;
+        for(int n:a)
+        {
+            prefixsum+=n;
+            if(map.containsKey(prefixsum-k))
             {
-                sum=sum+a[j];
-                if(sum==k)
-                {
-                    count++;
-                }
+                count+=map.get(prefixsum-k);
             }
+            map.put(prefixsum,map.getOrDefault(prefixsum,0)+1);
         }
-        return count;
         
+        return count; 
     }
 }
