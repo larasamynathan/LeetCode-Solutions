@@ -3,7 +3,7 @@ class Solution {
 
         int left = 0;
         int sum = 0;
-        int min = nums.length + 1;
+        int min = Integer.MAX_VALUE ;
 
         for (int right = 0; right < nums.length; right++) {
 
@@ -19,10 +19,10 @@ class Solution {
             }
         }
 
-        if (min == nums.length + 1) {
+        if (min == Integer.MAX_VALUE) {
             return 0;
         }
 
         return min;
     }
-}
+} 
