@@ -57,6 +57,7 @@
 | [0875-koko-eating-bananas](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0904-fruit-into-baskets) |
+| [0918-maximum-sum-circular-subarray](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0977-squares-of-a-sorted-array](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [0992-subarrays-with-k-different-integers](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0992-subarrays-with-k-different-integers) |
@@ -279,6 +280,7 @@
 | [0410-split-array-largest-sum](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
 | [0647-palindromic-substrings](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0647-palindromic-substrings) |
 | [0877-stone-game](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0877-stone-game) |
+| [0918-maximum-sum-circular-subarray](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0918-maximum-sum-circular-subarray) |
 ## Minimax
 |  |
 | ------- |
@@ -344,6 +346,7 @@
 | [0169-majority-element](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0347-top-k-frequent-elements](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
+| [0918-maximum-sum-circular-subarray](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0918-maximum-sum-circular-subarray) |
 ## Design
 |  |
 | ------- |
@@ -357,6 +360,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0622-design-circular-queue](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0641-design-circular-deque) |
+| [0918-maximum-sum-circular-subarray](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0918-maximum-sum-circular-subarray) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/2073-time-needed-to-buy-tickets) |
 ## Trie
@@ -435,4 +439,8 @@
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0523-continuous-subarray-sum) |
+## Monotonic Queue
+|  |
+| ------- |
+| [0918-maximum-sum-circular-subarray](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0918-maximum-sum-circular-subarray) |
 <!---LeetCode Topics End-->
