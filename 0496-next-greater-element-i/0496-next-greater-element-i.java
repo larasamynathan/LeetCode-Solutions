@@ -10,14 +10,11 @@ class Solution {
             }
             st.push(num);
         }
-        while(!st.isEmpty())
-        {
-            map.put(st.pop(),-1);
-        }
+        
         int ans[]=new int[num1.length];
         for(int i=0;i<num1.length;i++)
         {
-            ans[i]=map.get(num1[i]);
+            ans[i]=map.getOrDefault(num1[i],-1);
         }
     return ans;
     }
