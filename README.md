@@ -21,6 +21,7 @@
 | [0073-set-matrix-zeroes](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0075-sort-colors) |
+| [0085-maximal-rectangle](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0085-maximal-rectangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0136-single-number) |
 | [0152-maximum-product-subarray](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0152-maximum-product-subarray) |
@@ -249,6 +250,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
+| [0085-maximal-rectangle](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0085-maximal-rectangle) |
 | [0155-min-stack](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0155-min-stack) |
 | [0496-next-greater-element-i](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0503-next-greater-element-ii) |
@@ -263,6 +265,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
+| [0085-maximal-rectangle](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0085-maximal-rectangle) |
 | [0496-next-greater-element-i](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0739-daily-temperatures) |
@@ -284,6 +287,7 @@
 | [0005-longest-palindromic-substring](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0053-maximum-subarray) |
+| [0085-maximal-rectangle](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0085-maximal-rectangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0410-split-array-largest-sum) |
@@ -423,6 +427,7 @@
 | [0054-spiral-matrix](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0074-search-a-2d-matrix) |
+| [0085-maximal-rectangle](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0085-maximal-rectangle) |
 | [0240-search-a-2d-matrix-ii](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [1314-matrix-block-sum](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/1314-matrix-block-sum) |
