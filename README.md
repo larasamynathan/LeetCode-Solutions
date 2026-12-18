@@ -91,6 +91,7 @@
 | [0069-sqrtx](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0189-rotate-array) |
+| [0227-basic-calculator-ii](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0227-basic-calculator-ii) |
 | [0231-power-of-two](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0231-power-of-two) |
 | [0523-continuous-subarray-sum](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0523-continuous-subarray-sum) |
 | [0877-stone-game](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0877-stone-game) |
@@ -257,6 +258,7 @@
 | [0085-maximal-rectangle](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0085-maximal-rectangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0155-min-stack) |
+| [0227-basic-calculator-ii](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0227-basic-calculator-ii) |
 | [0394-decode-string](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0394-decode-string) |
 | [0496-next-greater-element-i](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0503-next-greater-element-ii) |
@@ -326,6 +328,7 @@
 | [0076-minimum-window-substring](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
 | [0125-valid-palindrome](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0151-reverse-words-in-a-string) |
+| [0227-basic-calculator-ii](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0344-reverse-string) |
