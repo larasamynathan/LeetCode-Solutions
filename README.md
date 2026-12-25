@@ -414,6 +414,7 @@
 | [0303-range-sum-query-immutable](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0303-range-sum-query-immutable) |
 | [0622-design-circular-queue](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0641-design-circular-deque) |
+| [0707-design-linked-list](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0707-design-linked-list) |
 | [1381-design-a-stack-with-increment-operation](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/1381-design-a-stack-with-increment-operation) |
 ## Queue
 |  |
@@ -446,6 +447,7 @@
 | [0328-odd-even-linked-list](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0328-odd-even-linked-list) |
 | [0622-design-circular-queue](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0641-design-circular-deque) |
+| [0707-design-linked-list](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/larasamynathan/LeetCode-Solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
