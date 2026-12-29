@@ -1,60 +1,51 @@
-// 
+
 class Solution {
     
     public ListNode sortList(ListNode head) {
         
-        // Base case
+       
         if (head == null || head.next == null) {
             return head;
         }
-
-        // Find middle
-        ListNode mid = getMid(head);
-
-        // Split the list
-        ListNode midNext = mid.next;
-        mid.next = null;
-
-        // Sort left and right parts
-        ListNode left = sortList(head);
-        ListNode right = sortList(midNext);
-
-        // Merge
-        return merge(left, right);
+    ListNode slow=head;
+    ListNode fast=head.next;
+    while(fast !=null && fast.next!=null)
+    {
+        slow=slow.next;
+        fast=fast.next.next;
     }
-
-    // Find middle node
-    ListNode getMid(ListNode node) {
-        
-        ListNode slow = node;
-        ListNode fast = node.next;
-
-        while (fast != null && fast.next != null) {
-            slow = slow.next;
-            fast = fast.next.next;
-        }
-
-        return slow;
+    ListNode second=slow.next;
+    slow.next=null;
+    ListNode left=sortList(head);
+    ListNode right=sortList(second);
+    return merge(left,right);
+       
     }
-
-    // Merge two sorted lists
-    ListNode merge(ListNode left, ListNode right) {
-        
-        if (left == null) {
-            return right;
+    private ListNode merge(ListNode list1,ListNode list2)
+    {ListNode dummy=new ListNode(0);
+        ListNode curr=dummy;
+        while(list1!=null && list2!=null)
+        {
+            if(list1.val<=list2.val)
+            {
+                curr.next=list1;
+                list1=list1.next;
+            }
+            else
+            {
+                curr.next=list2;
+                list2=list2.next;
+            }
+            curr=curr.next;
         }
-
-        if (right == null) {
-            return left;
+        if(list1!=null)
+        {
+            curr.next=list1;
         }
-
-        if (left.val < right.val) {
-            left.next = merge(left.next, right);
-            return left;
-        } 
-        else {
-            right.next = merge(left, right.next);
-            return right;
+        if(list2!=null)
+        {
+            curr.next=list2;
         }
+        return dummy.next;
     }
 }
