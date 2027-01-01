@@ -8,45 +8,68 @@
  *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
  * }
  */
+// class Solution {
+//     public ListNode mergeKLists(ListNode[] list) {
+    //     if(list==null || list.length==0)
+    //     return null;
+    //     ListNode result=list[0];
+    //     for(int i=1;i<list.length;i++)
+    //     {
+    //         result=merge(result,list[i]);
+    //     }
+    //     return result;
+    // }
+    // private ListNode merge(ListNode l1,ListNode l2)
+    // {
+    //     ListNode dummy=new ListNode(0);
+    //     ListNode curr=dummy;
+    //     while(l1!=null && l2!=null)
+    //     {
+    //         if(l1!=null && l2!=null)
+    //         {
+    //             if(l1.val <=l2.val)
+    //             {
+    //                 curr.next=l1;
+    //                 l1=l1.next;
+    //             }
+
+    //             else
+    //             {
+    //                 curr.next=l2;
+    //                 l2=l2.next;
+    //             }
+    //             curr=curr.next;
+    //         }
+    //     }
+    //         if(l1!=null)
+    //         curr.next=l1;
+    //         if(l2!=null)
+    //         curr.next=l2;
+            
+    //         return dummy.next;
+        
+//     }
+// }
 class Solution {
     public ListNode mergeKLists(ListNode[] list) {
-        if(list==null || list.length==0)
-        return null;
-        ListNode result=list[0];
-        for(int i=1;i<list.length;i++)
+        PriorityQueue<ListNode > pq=new PriorityQueue<>((a,b)-> a.val-b.val);
+        for(ListNode node:list)
         {
-            result=merge(result,list[i]);
+            if(node!=null)
+            pq.offer(node);
         }
-        return result;
-    }
-    private ListNode merge(ListNode l1,ListNode l2)
-    {
         ListNode dummy=new ListNode(0);
         ListNode curr=dummy;
-        while(l1!=null && l2!=null)
+        while(!pq.isEmpty())
         {
-            if(l1!=null && l2!=null)
+            ListNode node=pq.poll();
+            curr.next=node;
+            curr=curr.next;
+            if(node.next !=null)
             {
-                if(l1.val <=l2.val)
-                {
-                    curr.next=l1;
-                    l1=l1.next;
-                }
-
-                else
-                {
-                    curr.next=l2;
-                    l2=l2.next;
-                }
-                curr=curr.next;
+                pq.offer(node.next);
             }
         }
-            if(l1!=null)
-            curr.next=l1;
-            if(l2!=null)
-            curr.next=l2;
-            
-            return dummy.next;
-        
+        return dummy.next;
     }
-}
+    }
